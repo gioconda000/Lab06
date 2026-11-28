@@ -1,0 +1,19 @@
+# Работа 6. Разветвляющиеся алгоритмы
+
+Коноплин Дмитрий, бОТИ-261 · Вариант 14.
+
+## Условие
+
+По введённым `x` и `y` определить положение точки относительно заштрихованной области. По рисунку задания область задаётся условиями `y ≥ 2` и `16 ≤ x² + y² ≤ 36`. Программа различает внутренние точки, внешние точки и границу.
+
+[Открыть блок-схему в draw.io](https://app.diagrams.net/?dark=auto#R7Ztbk6I4FMc/DY/bBUEQH8XLzMNs1Vb1w848RoiQNhgr4mjvp99cIV56xkv1oILdRSWHk2NIfvmfgIXjj4rdHBPkADehxYqh9Rqljj92AJhDsuZ24PgTxx1yB/Hvj1IMMwYLXsHacQUz9JcrPIG7hAVSVmfsOkN5jCfO2HOiviwP5VHGEoWRPAbyGMpjTzr7xsFURdnXbeuG0WH/TC+L3RcGV/nfNEWEW9Kd6lTo91Q/03dlGPSBMmTMXI5bG17xf/pqPGPd4BSttU2ZSkpJiVf7xoQulygp92yQMbrdd5tTku4ZxFjudUMYXhNI0JHbvzgtc2WNQL+2f0U4y803e+FAnSmgcdaB1zlM6dYyHQ+jGUxGafnh6XrER4gQCwv9PQ6YXt62ukyGluXt4eBxOP0N6/LdDC2jm2Uq4fccP4Ys0bMf8JAxXyNkRAll0tef98Qft29zXKLXFUyE55Yjx215WRAdZV0yukBWQyA/1Rkzh96LCDany1J/qWfqVltPfrR9CgtMBMRDhiERAXkn8DITHeY1dXU/IdlYy3EwNguoWo5qMcV6mapGiJVoZ43Sr4fbWnGIFqhk77yeWwyGkYq7rXkFPW3TXxO4enb1qvR1FerVklWRz0WA+2gKLoZldg4sfPWsRJF7QUIQoVIT/XiFGOZdRezw3D/1iXit5th98cAJtOTn4dBSSg+MnHPAPHkERqf5XGtJj+RE3wtrXs9vELbkLGXKaTHbrJ+GlYnEwLN2ApUeRQadSpUqB+/IDVgSNpaW2PGnd0MWCMIGyUq7nCdhG5otqIKkkqew5krrktqmRgawClE7wqAxuiIvuCO60GV0ncLp4bSLOSMgUpwYkbGcmKoOYjkxuh4SPiTxjPFSJkrOaCKoM+34vcQECO64wulCc1gdbb3MDUMjWM1blg7f5VAoXnhRjrBAIhIbKl6uwKk1Ka72UBaPdQgv/CDGEZS/DZnpkH5YIa6D3VGS7UWgQV6z7l7hunsFuVf73R2DgHEYW3eu1VKYSk97WYytvWDPotp+tGR2jYLxuDGCDxN5swTnbVRcIY8DoZBack9I4aFcWspotVZqazest40TJZ13pJXBIGiQNNxp5Z/USteQ6Vta6VpaGenbIBXzvjSxWVLfOlL/DKmPnMYPxbXvRg0iu7jsfryNT3vuRNqa5YR0nDwIJ80+iEFa3FBqfo8+8ZOsIYduWKK94BFMIsKrrlJW5jSjS0gmtTXef0xY+3yjdKXpsUBCy3Qofkjn1RmhyUKZpphcTpp/QJqoEzhDJIbJIpPdOpWW0Q6X32X2DnTtR9U3Pj/WKVH9oa9LDUwJWYb08M2O0byONIYILPHP/YlqBhvvOmxmHTZnY5M8ITbgOmySFmHjWdBYnHzXF1JD8xKcxCY9nQjt5PcEIPkdSJ+tP+g0SD3z1OHREepdhxDqEDobofkTprDgOmzmLcLm1hSWPbnyhB1Cn608eSt2Qf3rQMpaC5L7C5C8kyCRJ0xh0XXY5C3C5tYUhp88hQ06hD47hb21IoWZF64uJemtRSTdKkaLJ8xh3pVPoHGLuLlVgR6XG+nzweuMur313uj+i6/8rHn3VZ3QDeTrs9LyPw==)
+
+![Блок-схема](flowchart.png)
+
+## Контрольный пример
+
+При вводе `0 5` точка внутри области, при вводе `0 0` снаружи, при вводе `0 4` на границе.
+
+## Практические задания
+
+`practice.c` проверяет високосный год, вычисляет кусочную функцию из задания 6.2 и определяет тип треугольника по трём сторонам. Контроль для кусочной функции даёт `F(2) = 1` и `F(14) = 0.2`.
